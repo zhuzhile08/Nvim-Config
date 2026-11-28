@@ -14,7 +14,7 @@ return {
 		{ "<leader>wl", "<Cmd>BufferMoveNext<CR>", noremap = true, silent = true, desc = "Move Buffer Right" },
 
 		{
-			"<leader>Q", function()
+			"<leader>1", function()
 				vim.cmd("BufferClose!")
 			end, noremap = true, silent = true, desc = "Close Buffer without Saving"
 		},
