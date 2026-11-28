@@ -68,6 +68,8 @@ kmap.set("n", " ", "<Nop>", { silent = true, remap = false }) -- Clear the space
 vim.g.mapleader = " "
 
 
+-- Custom keybindings
+
 kmap.set("i", "<Esc>", "<Esc>:update<CR>", snoremap("Exit insert mode")) -- Exit insert mode with just escape
 kmap.set("t", "<Esc>", function ()
 	if vim.g.lazygit_opened == 1 then
@@ -102,6 +104,9 @@ kmap.set("n", "N", "Nzzzv", snoremap("Auto search upwards"))
 kmap.set('n', '<leader>c', function()
 	vim.fn.setreg("/", "")
 end, snoremap("Clear search registers"))
+
+vim.api.nvim_set_keymap("n", "gD", "<cmd>lua vim.lsp.buf.declaration()<CR>", snoremap("Goto Declaration"))
+vim.api.nvim_set_keymap("n", "gd", "<cmd>lua vim.lsp.buf.definition()<CR>", snoremap("Goto Definition"))
 
 
 -- System custom config
