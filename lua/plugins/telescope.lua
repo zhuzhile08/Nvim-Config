@@ -36,8 +36,8 @@ return {
 
 			vim.keymap.set("n", "<leader>ff", ":Telescope find_files<CR>", { desc = "Telescope find files" })
 			vim.keymap.set("n", "<leader>fb", ":Telescope buffers<CR>", { desc = "Telescope buffers" })
-			vim.keymap.set({ "n", "v" }, "<leader>fs", ":Telescope grep_string<CR>", { desc = "Telescope find marked string" })
 			vim.keymap.set("n", "<leader>fF", ":Telescope file_browser<CR>", { desc = "Telescope find folder" })
+			vim.keymap.set("n", "<leader>fS", ":Telescope grep_string<CR>", { desc = "Telescope grep string" })
 
 			vim.keymap.set("n", "<leader>fg", function () telescope.extensions.lazygit.lazygit() end, { desc = "Telescope find git submodules" })
 
